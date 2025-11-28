@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Cybersecurity Portfolio - Sreehari Vadavathi
+
+A modern, responsive portfolio website showcasing cybersecurity expertise, built with HTML, CSS, and JavaScript.
+
+## Features
+
+- 🎨 **Modern Design**: Cybersecurity-themed dark interface with neon accents
+- 📱 **Fully Responsive**: Optimized for all devices (mobile, tablet, desktop)
+- ⚡ **Smooth Animations**: Scroll-triggered animations and transitions
+- 🔒 **Security-Focused**: Terminal-inspired elements and cybersecurity aesthetics
+- 🚀 **Fast Performance**: Lightweight and optimized for speed
+- ♿ **Accessible**: Semantic HTML and keyboard navigation support
+
+## Sections
+
+1. **Hero**: Eye-catching introduction with animated background
+2. **About**: Personal introduction with terminal window animation
+3. **Education**: Timeline of academic achievements
+4. **Certifications**: Professional certifications display
+5. **Experience**: Detailed work history with responsibilities
+6. **Projects**: Showcase of cybersecurity home lab project
+7. **Skills**: Comprehensive list of technical skills and frameworks
+8. **Contact**: Contact information and social links
+
+## Technologies Used
+
+- HTML5
+- CSS3 (Custom Properties, Grid, Flexbox)
+- Vanilla JavaScript (ES6+)
+- Google Fonts (Inter, JetBrains Mono)
 
 ## Getting Started
 
-First, run the development server:
+1. Clone or download this repository
+2. Open `index.html` in your web browser
+3. No build process or dependencies required!
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Customization
+
+### Colors
+Edit CSS variables in `styles.css`:
+```css
+:root {
+    --primary-color: #00ff88;
+    --secondary-color: #0066ff;
+    --bg-primary: #0a0e27;
+    /* ... */
+}
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Content
+- Update personal information in `index.html`
+- Modify sections as needed
+- Add or remove skills, projects, etc.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Styling
+- All styles are in `styles.css`
+- Responsive breakpoints: 768px (tablet), 480px (mobile)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Browser Support
 
-## Learn More
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
 
-To learn more about Next.js, take a look at the following resources:
+## Performance
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- No external dependencies (except Google Fonts)
+- Optimized images and animations
+- Lazy loading support
+- Smooth scroll behavior
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## License
 
-## Deploy on Vercel
+This portfolio is open source and available for personal use.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Contact
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Email**: Sreehari786123@gmail.com
+- **GitHub**: github.com/sreehari-vadavathi
+- **LinkedIn**: linkedin.com/in/sreehari-v-65399227b/
+
+---
+
+Built with ❤️ by Sreehari Vadavathi
+
